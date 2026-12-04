@@ -1,14 +1,19 @@
 {
-  "fetchedAt": "2026-11-30T16:37:39.299Z",
-  "topicCount": 2,
+  "fetchedAt": "2026-12-04T05:45:17.541Z",
+  "topicCount": 3,
   "topics": [
     {
-      "topic": "russian ukraine war",
+      "topic": "utah jazz vs portland trail blazers timeline",
       "score": 100,
       "source": "google-trends"
     },
     {
-      "topic": "apple music replay 2026",
+      "topic": "ace bailey",
+      "score": 25,
+      "source": "google-trends"
+    },
+    {
+      "topic": "portland trail blazers vs utah jazz match player stats",
       "score": 10,
       "source": "google-trends"
     }
