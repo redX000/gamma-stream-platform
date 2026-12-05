@@ -1,20 +1,10 @@
 {
-  "fetchedAt": "2026-12-04T05:45:17.541Z",
-  "topicCount": 3,
+  "fetchedAt": "2026-12-05T14:02:26.899Z",
+  "topicCount": 1,
   "topics": [
     {
-      "topic": "utah jazz vs portland trail blazers timeline",
+      "topic": "blaise metreweli",
       "score": 100,
-      "source": "google-trends"
-    },
-    {
-      "topic": "ace bailey",
-      "score": 25,
-      "source": "google-trends"
-    },
-    {
-      "topic": "portland trail blazers vs utah jazz match player stats",
-      "score": 10,
       "source": "google-trends"
     }
   ]
